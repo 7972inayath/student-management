@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Student Management System</h1>
+    <p class="subtitle">Manage your student records</p>
+
+    <div class="form-box">
+        <h2 id="formTitle">Add New Student</h2>
+
+        <form id="studentForm">
+            <input type="hidden" id="studentId">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter Student Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter Email"
+                required
+            >
+
+            <input
+                type="text"
+                id="course"
+                placeholder="Enter Course"
+                required
+            >
+
+            <button type="submit" id="submitBtn">
+                Add Student
+            </button>
+
+            <button type="button" id="cancelBtn" hidden onclick="resetForm()">
+                Cancel Edit
+            </button>
+        </form>
+    </div>
+
+    <h2>Student Records</h2>
+
+    <div id="message"></div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Course</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentTable">
+                <tr>
+                    <td colspan="5">Loading...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
